@@ -1,4 +1,3 @@
-# Readers-Writers Problem
 # Day 38 - Operating Systems Project
 
 readers = 0
