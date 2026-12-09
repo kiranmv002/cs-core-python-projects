@@ -81,7 +81,7 @@ while True:
 
     elif choice == "4":
 
-        print("Exiting...")
+        print("Exiting..")
         break
 
     else:
