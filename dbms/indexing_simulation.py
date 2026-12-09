@@ -65,7 +65,7 @@ def main():
             search_record(index)
 
         elif choice == "2":
-            print("Exiting...")
+            print("Exiting..")
             break
 
         else:
