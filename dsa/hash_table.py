@@ -10,7 +10,7 @@ class HashTable:
     def hash_function(self, key):
         return key % self.size
 
-    # Insert key-value
+    # key-value
     def insert(self, key, value):
         index = self.hash_function(key)
 
