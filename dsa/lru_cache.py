@@ -25,7 +25,7 @@ class LRUCache:
         print("Current Cache:", self.cache)
 
 
-# -------- MAIN --------
+# ------- MAIN -------
 
 capacity = int(input("Enter cache size: "))
 lru = LRUCache(capacity)
