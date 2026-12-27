@@ -110,7 +110,7 @@ def update_record():
 
 def menu():
     while True:
-        print("\n--- Mini Database System ---")
+        print("\n---- Mini Database System ----")
         print("1. Insert Record")
         print("2. View Records")
         print("3. Search Record")
