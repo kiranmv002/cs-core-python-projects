@@ -57,7 +57,7 @@ def bankers_algorithm(p, r, allocation, max_matrix, available):
         print("\nSystem is in DEADLOCK state")
 
 
-# ---------------- MAIN ----------------
+# --------------- MAIN ---------------
 
 p = int(input("Enter number of processes: "))
 r = int(input("Enter number of resources: "))
